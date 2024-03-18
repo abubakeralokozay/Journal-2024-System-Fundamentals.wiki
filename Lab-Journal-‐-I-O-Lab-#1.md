@@ -1,0 +1,11 @@
+Lab Journal- I/O Lab #1
+
+1. Performance Monitor: Performance Monitor is a system tool in Windows that allows users to monitor and analyze the performance of various hardware and software components on the computer. It provides real-time monitoring of parameters such as CPU usage, memory usage, disk activity, and network activity, helping users to diagnose performance issues and optimize system performance.
+
+2. Interrupt Requests: Interrupt Requests (IRQs) are signals sent by hardware devices to the CPU to request attention or service. When a hardware device needs to communicate with the CPU, it sends an interrupt request, causing the CPU to temporarily suspend its current task and handle the request from the device. Each hardware device is assigned a specific IRQ number to ensure proper communication and prevent conflicts.
+
+3. I/O port: Input/Output (I/O) port is a communication endpoint used by hardware devices to exchange data with the computer's CPU or memory. I/O ports are typically assigned specific addresses in the system's memory map, allowing devices to read from or write to these addresses to transfer data. Examples of I/O ports include USB ports, serial ports, parallel ports, and network ports.
+
+4. Counters: Counters are used to collect and measure specific performance data or events over a period of time. In the context of performance monitoring, counters provide valuable information about various system components, such as CPU usage, disk activity, network traffic, and memory usage. By tracking and analyzing counter data, users can identify performance bottlenecks, optimize system resources, and troubleshoot issues effectively.
+
+5. Data Collector Set: A Data Collector Set is a collection of performance counters, event logs, trace logs, and system configurations that can be saved and scheduled to run at specific intervals. Data Collector Sets allow users to gather and analyze performance data over time, helping them monitor system health, diagnose problems, and optimize performance. Data Collector Sets can be customized to collect specific types of data based on user requirements and can be used for performance monitoring, troubleshooting, and capacity planning.
